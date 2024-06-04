@@ -12,7 +12,7 @@ This macro hatches the best egg, grinds the last zone, and completes related tas
 - Hatches your best egg.
 - Auto-reconnects.
 
-# 🛠️ Installation
+# Installation
 
 ## AutoHotKey
 Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
@@ -22,9 +22,10 @@ Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 2. Unzip the downloaded file.
 3. Remove the zip file after extraction.
 
-# 🖥️ System, Client, & Game Requirements
+# Requirements
 
-## Computer
+## Computer Settings
+
 | Setting | Requirement | How To Change |
 | --- | --- | --- |
 | Display Resolution | 1920x1080 | <kbd>Windows</kbd>+<kbd>I</kbd> > `Home` > `Display` |
@@ -32,7 +33,8 @@ Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 | Keyboard | QWERTY | <kbd>Windows</kbd>+<kbd>I</kbd> > `Time & language` > `Language & region` |
 | Language | English | <kbd>Windows</kbd>+<kbd>I</kbd> > `Time & language` > `Language & region` |
 
-## Roblox
+## Roblox Settings
+
 | Setting | Requirement | How To Change |
 | --- | --- | --- |
 | Roblox Version | Web (not Microsoft Store) | https://www.roblox.com/ |
@@ -42,25 +44,22 @@ Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 | Vibrations | Off | `Settings icon` > `Action Menu` |
 
 ## Pet Simulator 99
+
 Ensure all worlds and zones are unlocked.
 
-# 🍎 Item Requirements
-
-## Items Required
+### Items Required
 The following are recommended for the macro.
 - Auto Farm Gamepass
 
-## Items Recommended
+### Items Recommended
 The following are recommended for the macro.
 - Super Magnet Enchant
 
-# ▶️ Running the Macro
+# Using the Macro
 
 ## Loading the Macro
 1. Navigate to the folder where you extracted the zip file.
 2. Double-click the `ahk` file. This will initiate the macro and display the user interface.
-
-# 🕹️ Using the Macro
 
 ## Regular Use
 1. Load Pet Simulator 99.
@@ -70,7 +69,7 @@ The following are recommended for the macro.
 > [!NOTE]  
 > Do not rotate the camera. It can be zoomed in and out but any rotation will cause any movement to certain areas to fail.
 
-# ⌨️ Hot Keys
+# Hot Keys
 | Key | Function |
 | --- | --- |
 | <kbd>F5</kbd> | Exit the macro. |
@@ -79,7 +78,7 @@ The following are recommended for the macro.
 > [!NOTE]  
 >  These shortcuts are configurable in the `Settings.ini` file.
 
-# 🗔 User Interface
+# User Interface
 
 | Control | Type | Description |
 | --- | --- | --- |
@@ -89,7 +88,7 @@ The following are recommended for the macro.
 | Reconnect | Button | Initiates a reconnection |
 | Default Font | Button | Reinstates the default Roblox font (requires changing worlds or restarting Roblox to take effect) |
 
-# ⚙️ User Configuration
+# User Configuration
 
 ## Basic Configuration
 Basic configuration is completed in the `Settings.ini` file. Any changes made to this file take effect immediately.
