@@ -91,19 +91,12 @@ The following are recommended for the macro.
 # ⚙️ User Configuration
 
 ## Basic Configuration
-Basic configuration is completed in the `Settings\Settings.ini` file. Any changes made to this file take effect immediately.
+Basic configuration is completed in the `Settings.ini` file. Any changes made to this file take effect immediately.
 
 ## Advanced Configuration
 Advanced configuration is completed using the following `ahk` files. The macro must be restarted for any of these changes to take effect.
 | File | Description |
 | --- | --- |
-| `Lib\Quests.ahk` | Contains individual quest priorities (a priority of 0 disables a quest). |
 | `Lib\Movement.ahk` | Contains paths to different areas (e.g., VIP, best egg). |
 | `Lib\Coords.ahk` | Contains coordinate locations for PS99 controls. |
 | `Lib\Delays.ahk` | Contains delay times between different in-game actions (e.g., after closing the Inventory menu). |
-
-# ⚠️ Known Issues
-
-### Supercomputer!
-> [!IMPORTANT]
-> When performing automated conversions with calculated angles under 10°, the macro initiates at a 2.5° angle and increments as needed. However, there is an issue where 2.5° selections are occasionally misinterpreted as approximately 90°, resulting in significantly more pets being converted than required.
