@@ -10,6 +10,7 @@ This macro hatches the best egg, grinds the last zone, and completes related tas
 - Drop sprinklers in the last zone.
 - Uses your ultimate in the last zone.
 - Hatches your best egg.
+- Auto-reconnects.
 
 # 🛠️ Installation
 
